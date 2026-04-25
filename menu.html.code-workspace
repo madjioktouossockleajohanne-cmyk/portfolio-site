@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../menu.html"
+		},
+		{
+			"path": "../../Demo blog"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Demo blog"
+	}
+}
